@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus TUF\\source\\repos\\123\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CC95543-15C5-43B3-9D6A-E8617D9409EF}|console\\console.csproj|c:\\users\\asus tuf\\source\\repos\\123\\console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CC95543-15C5-43B3-9D6A-E8617D9409EF}|console\\console.csproj|solutionrelative:console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFA24A2-5908-421B-A470-F3188C26F40C}|123\\123.csproj|c:\\users\\asus tuf\\source\\repos\\123\\123\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFA24A2-5908-421B-A470-F3188C26F40C}|123\\123.csproj|solutionrelative:123\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFA24A2-5908-421B-A470-F3188C26F40C}|123\\123.csproj|c:\\users\\asus tuf\\source\\repos\\123\\123\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFA24A2-5908-421B-A470-F3188C26F40C}|123\\123.csproj|solutionrelative:123\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CC95543-15C5-43B3-9D6A-E8617D9409EF}|console\\console.csproj|c:\\users\\asus tuf\\source\\repos\\123\\console\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CC95543-15C5-43B3-9D6A-E8617D9409EF}|console\\console.csproj|solutionrelative:console\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CC95543-15C5-43B3-9D6A-E8617D9409EF}|console\\console.csproj|c:\\users\\asus tuf\\source\\repos\\123\\console\\checking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CC95543-15C5-43B3-9D6A-E8617D9409EF}|console\\console.csproj|solutionrelative:console\\checking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91EA35D0-0E33-4029-AB23-D73C4EEDDD0E}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\asus tuf\\source\\repos\\123\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91EA35D0-0E33-4029-AB23-D73C4EEDDD0E}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91EA35D0-0E33-4029-AB23-D73C4EEDDD0E}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\asus tuf\\source\\repos\\123\\consoleapp1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91EA35D0-0E33-4029-AB23-D73C4EEDDD0E}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFA24A2-5908-421B-A470-F3188C26F40C}|123\\123.csproj|c:\\users\\asus tuf\\source\\repos\\123\\123\\search.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFA24A2-5908-421B-A470-F3188C26F40C}|123\\123.csproj|solutionrelative:123\\search.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DC6993A-267F-416C-A0CE-B33A8919703B}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\asus tuf\\source\\repos\\123\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DC6993A-267F-416C-A0CE-B33A8919703B}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "search.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\123\\123\\search.cs",
+              "RelativeDocumentMoniker": "123\\search.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\123\\123\\search.cs",
+              "RelativeToolTip": "123\\search.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T18:36:33.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\123\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\123\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T18:58:19.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\123\\ConsoleApp1\\Class1.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Class1.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\123\\ConsoleApp1\\Class1.cs",
+              "RelativeToolTip": "ConsoleApp1\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:05:59.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\123\\ConsoleApp2\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\123\\ConsoleApp2\\Program.cs",
+              "RelativeToolTip": "ConsoleApp2\\Program.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowF4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T19:15:33.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Checking.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\123\\console\\Checking.cs",
+              "RelativeDocumentMoniker": "console\\Checking.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\123\\console\\Checking.cs",
+              "RelativeToolTip": "console\\Checking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:00:02.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\123\\console\\Student.cs",
+              "RelativeDocumentMoniker": "console\\Student.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\123\\console\\Student.cs",
+              "RelativeToolTip": "console\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:46:16.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\123\\console\\Program.cs",
+              "RelativeDocumentMoniker": "console\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\123\\console\\Program.cs",
+              "RelativeToolTip": "console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:31:36.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "doctor.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\123\\123\\doctor.cs",
+              "RelativeDocumentMoniker": "123\\doctor.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\123\\123\\doctor.cs",
+              "RelativeToolTip": "123\\doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T18:33:50.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\123\\123\\Program.cs",
+              "RelativeDocumentMoniker": "123\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\123\\123\\Program.cs",
+              "RelativeToolTip": "123\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T18:28:06.815Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

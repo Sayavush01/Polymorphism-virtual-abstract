@@ -1,0 +1,14 @@
+C:\Users\Asus TUF\source\repos\123\console\obj\Debug\net8.0\console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus TUF\source\repos\123\console\obj\Debug\net8.0\console.AssemblyInfoInputs.cache
+C:\Users\Asus TUF\source\repos\123\console\obj\Debug\net8.0\console.AssemblyInfo.cs
+C:\Users\Asus TUF\source\repos\123\console\obj\Debug\net8.0\console.csproj.CoreCompileInputs.cache
+C:\Users\Asus TUF\source\repos\123\console\bin\Debug\net8.0\console.exe
+C:\Users\Asus TUF\source\repos\123\console\bin\Debug\net8.0\console.deps.json
+C:\Users\Asus TUF\source\repos\123\console\bin\Debug\net8.0\console.runtimeconfig.json
+C:\Users\Asus TUF\source\repos\123\console\bin\Debug\net8.0\console.dll
+C:\Users\Asus TUF\source\repos\123\console\bin\Debug\net8.0\console.pdb
+C:\Users\Asus TUF\source\repos\123\console\obj\Debug\net8.0\console.dll
+C:\Users\Asus TUF\source\repos\123\console\obj\Debug\net8.0\refint\console.dll
+C:\Users\Asus TUF\source\repos\123\console\obj\Debug\net8.0\console.pdb
+C:\Users\Asus TUF\source\repos\123\console\obj\Debug\net8.0\console.genruntimeconfig.cache
+C:\Users\Asus TUF\source\repos\123\console\obj\Debug\net8.0\ref\console.dll
